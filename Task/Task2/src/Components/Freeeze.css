@@ -84,7 +84,7 @@
 
 .badge a{
   text-decoration: none;
-  font-size:30px;
+  font-size:25px;
 }
 
 .badge::after {
@@ -154,7 +154,7 @@
   color: #fff;
 }
 
-/* Bootstrap Icons */
+
 .feature i {
   font-size: 48px;
   margin-bottom: 15px;
@@ -198,7 +198,10 @@
 }
 
 
-@media (max-width: 768px) {
+@media (min-width: 320px) and (max-width: 643px) {
+  .menu{
+    display: none;
+  }
   .content2 {
     flex-direction: column;
     text-align: center;
@@ -213,7 +216,29 @@
   .badge {
     width: 90px;
     height: 90px;
-    bottom: 330px;
+    bottom: 290px;
     left: 220px;
   }
+
+  .features{
+    display: flex;
+    flex-direction: column;
+  }
+
+.footer{
+  display: flex;
+  flex-direction: column;
+}
+
+}
+
+
+@media (min-width: 643px) and (max-width: 768px) {
+  .badge {
+    width: 90px;
+    height: 90px;
+    bottom: 100px;
+    left: 460px;
+  }
+
 }
